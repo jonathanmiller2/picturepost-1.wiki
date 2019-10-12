@@ -1,0 +1,2 @@
+The code for the website uses "Config.get(key)" in several places. This config comes from "picturepost.cfg", which is located in ~/picturepost/conf/.   
+To make configuration changes, simply change the values located in this config file.   
