@@ -14,3 +14,7 @@ Now, to actually generate the text of the CSR, you run this command:
 The CSR was generated for me in the directory /etc/pki/tls/certs/picturepost.ou.edu.csr, which i found using `locate csr`
 
 I figured this steps out using this tutorial: https://support.comodo.com/index.php?/Knowledgebase/Article/View/90/19/csr-generation-java-based-web-servers-tomcat-using-keytool
+
+I received the certificate and tried adding it to the keystore. I have no idea if it worked.
+
+I then went to /etc/tomcat/server.xml uncommented lines 87-90 which is the SSL connector. Still trying to figure out if this worked.
