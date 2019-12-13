@@ -1,3 +1,5 @@
+MOST changes will be reflected in the site automatically, however, if you completely need to redeploy the site (most likely because something wrong has happened with the database), you can use this method.
+
 1. Make/save to the website files on the server
 1. CD into ~/picturepost/bin on server
 2. Run command: perl picpost redeploy
