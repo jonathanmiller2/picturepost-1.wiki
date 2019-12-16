@@ -26,3 +26,5 @@ Type in `ssh -v -i [PATH_TO_OPENSSH_KEY] [USERNAME]@[HOST]`
 Host should be the external IP of the VM, and your username should be the user of your computer.
 
 Use `sudo -i` to become root
+
+Trying this tomorrow: https://cloud.google.com/compute/docs/instances/connecting-advanced#root
