@@ -24,3 +24,5 @@ In VSCode, use f1 -> Remote-SSH: Connect to Host -> Add New SSH Host...
 Type in `ssh -v -i [PATH_TO_OPENSSH_KEY] [USERNAME]@[HOST]`
 
 Host should be the external IP of the VM, and your username should be the user of your computer.
+
+Use `sudo -i` to become root
